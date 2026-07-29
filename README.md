@@ -1,4 +1,4 @@
-# Frendi — ntfound-dev
+# Frendi Cahyo Widodo
 
 **Full Stack & Web3 Developer** · Founder & Lead Engineer at [DXJ Labs](https://github.com/DXJLabs)
 
@@ -93,16 +93,16 @@ These are independent hackathon projects that I designed and built to explore di
 
 ---
 
-## Recognition & Learning
+## Verified Certifications & Recognition
 
-- **Top 12 — Starknet Re{Define} Hackathon, Privacy Track** with CAREL Protocol
-- **Creating a Web3 Startup** — Starknet Foundation
-- **IBM Java Developer Professional Certificate**
-- **Google Cybersecurity Professional Certificate**
-- **Blockchain Specialization** — University at Buffalo
-- **Security for Blockchain and DApps** — LearnQuest
-- **Python for Everybody** — University of Michigan
-- **JavaScript for Beginners** — University of California, Davis
+- **Top 12 — Starknet Re{Define} Hackathon, Privacy Track** — [CAREL Protocol repository](https://github.com/ntfound-dev/zkcarel_protocol)
+- **[Creating a Web3 Startup](https://mycourse.app/E1kKPi9tSTjH0zrCf)** — Starknet Foundation · Credential ID `6a5874194ab56d45ff0dc26d`
+- **[IBM Java Developer Professional Certificate](https://coursera.org/share/c364546c76375a5b193b60b2e28aa3a7)** — IBM
+- **[Google Cybersecurity Professional Certificate](https://coursera.org/share/aa71458f91c5df4b13bc1de298db5f59)** — Google
+- **[Blockchain Specialization](https://coursera.org/share/22c5816df73895e8b12ca58552242590)** — University at Buffalo
+- **[Security for Blockchain and DApps Specialization](https://coursera.org/share/0d9abb439f7ed8527ae89d0bf43aa4a3)** — LearnQuest
+- **[Python for Everybody Specialization](https://coursera.org/share/6ea0ad3af2d8a4848f0dbdf80cd92b42)** — University of Michigan
+- **[JavaScript for Beginners Specialization](https://coursera.org/share/f3eb5bce6b6c858b1ff4fe155b307ab0)** — University of California, Davis
 
 ---
 
