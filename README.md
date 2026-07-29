@@ -1,4 +1,4 @@
-# Frendi Cahyo Widodo
+# Frendi — ntfound-dev
 
 **Full Stack & Web3 Developer** · Founder & Lead Engineer at [DXJ Labs](https://github.com/DXJLabs)
 
