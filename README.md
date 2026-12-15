@@ -25,9 +25,9 @@ My work includes:
 - testing, deployment, and developer infrastructure
 - technical and product documentation
 
-DXJ Labs is currently developing **[VEIL](https://github.com/DXJLabs/velix)**, a private Deal Room on Starknet for encrypted communication, offer negotiation, payment memos, and escrow coordination.
+DXJ Labs is currently developing **[VINSS](https://github.com/DXJLabs/vinss)**, a shielded Deal Room for two-party crypto-native transactions on Starknet. It brings encrypted conversation, structured offer negotiation, escrow, fulfillment, settlement, and verifiable evidence into a single deal lifecycle.
 
-VEIL is in pre-production development. Continued development is being prepared through technical validation, ecosystem collaboration, and grant funding.
+VINSS is under development, with technical validation focused on STRK20 shielded execution and privacy-sensitive deal coordination.
 
 ---
 
