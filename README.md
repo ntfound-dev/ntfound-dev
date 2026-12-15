@@ -2,7 +2,7 @@
 
 **Independent Full Stack & Web3 Developer** · Building projects under [DXJ Labs](https://github.com/DXJLabs)
 
-Software engineer from East Kalimantan, Indonesia, building end-to-end products across frontend, backend, APIs, smart contracts, infrastructure, testing, deployment, and technical documentation.
+Independent software developer from East Kalimantan, Indonesia, building and experimenting with full-stack applications, blockchain protocols, and open-source software. My portfolio consists of personal development projects, prototypes, and hackathon builds.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ntfound--dev-181717?style=flat&logo=github)](https://github.com/ntfound-dev)
 [![DXJ Labs](https://img.shields.io/badge/Organization-DXJ%20Labs-111111?style=flat)](https://github.com/DXJLabs)
@@ -16,7 +16,7 @@ Software engineer from East Kalimantan, Indonesia, building end-to-end products 
 
 **DXJ Labs** is my independent development initiative for exploring and prototyping technology products.
 
-My work includes:
+Areas I work on through these projects:
 
 - product and system architecture
 - frontend and backend development
@@ -25,7 +25,7 @@ My work includes:
 - testing, deployment, and developer infrastructure
 - technical and product documentation
 
-DXJ Labs is currently developing **[VINSS](https://github.com/DXJLabs/vinss)**, a shielded Deal Room for two-party crypto-native transactions on Starknet. It brings encrypted conversation, structured offer negotiation, escrow, fulfillment, settlement, and verifiable evidence into a single deal lifecycle.
+I am currently developing **[VINSS](https://github.com/DXJLabs/vinss)**, a shielded Deal Room for two-party crypto-native transactions on Starknet. It brings encrypted conversation, structured offer negotiation, escrow, fulfillment, settlement, and verifiable evidence into a single deal lifecycle.
 
 VINSS is under development, with technical validation focused on STRK20 shielded execution and privacy-sensitive deal coordination.
 
@@ -33,7 +33,7 @@ VINSS is under development, with technical validation focused on STRK20 shielded
 
 A 3D farming, ranching, business and life simulation on Gno.land, with four interconnected professions, on-chain economic state, productive NFTs, marketplaces, barter and indexed rankings.
 
-I built the game client, Gno contracts, backend integrations, release tooling, automated tests and technical documentation. The public application is configured for Onyx testnet; the unified contract remains a release candidate. Independent security review is pending. A separate Stellar/Soroban integration is planned, not deployed.
+My work on this prototype includes the game client, Gno contracts, backend integrations, release tooling, automated tests and technical documentation. The public application is configured for Onyx testnet; the unified contract remains a release candidate. Independent security review is pending. A separate Stellar/Soroban integration is planned, not deployed.
 
 **Stack:** Gno, JavaScript, Three.js, Node.js, Python, GitHub Actions, Vercel.
 
@@ -67,7 +67,9 @@ These are independent hackathon projects that I designed and built to explore di
 
 ---
 
-## Technical Stack
+## Technologies Used in Projects
+
+These are technologies I have worked with across personal projects and hackathon builds, not a claim of equal proficiency or professional experience in each.
 
 ### Core Languages
 
@@ -109,9 +111,9 @@ These are independent hackathon projects that I designed and built to explore di
 
 ---
 
-## Verified Certifications & Recognition
+## Certifications & Recognition
 
-- **Top 12 — Starknet Re{Define} Hackathon, Privacy Track** — [CAREL Protocol repository](https://github.com/ntfound-dev/zkcarel_protocol)
+- **Top 12 — Starknet Re{Define} Hackathon, Privacy Track** (as reported in the project portfolio) — [CAREL Protocol repository](https://github.com/ntfound-dev/zkcarel_protocol)
 - **[Creating a Web3 Startup](https://mycourse.app/E1kKPi9tSTjH0zrCf)** — Starknet Foundation · Credential ID `6a5874194ab56d45ff0dc26d`
 - **[IBM Java Developer Professional Certificate](https://coursera.org/share/c364546c76375a5b193b60b2e28aa3a7)** — IBM
 - **[Google Cybersecurity Professional Certificate](https://coursera.org/share/aa71458f91c5df4b13bc1de298db5f59)** — Google
