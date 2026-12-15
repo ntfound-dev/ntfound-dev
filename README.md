@@ -1,6 +1,6 @@
 # Frendi Cahyo Widodo
 
-**Full Stack & Web3 Developer** · Founder & Lead Engineer at [DXJ Labs](https://github.com/DXJLabs)
+**Independent Full Stack & Web3 Developer** · Building projects under [DXJ Labs](https://github.com/DXJLabs)
 
 Software engineer from East Kalimantan, Indonesia, building end-to-end products across frontend, backend, APIs, smart contracts, infrastructure, testing, deployment, and technical documentation.
 
@@ -14,7 +14,7 @@ Software engineer from East Kalimantan, Indonesia, building end-to-end products 
 
 ### DXJ Labs
 
-I am the Founder and Lead Engineer at **DXJ Labs**, an early-stage technology product studio.
+**DXJ Labs** is my independent development initiative for exploring and prototyping technology products.
 
 My work includes:
 
@@ -28,6 +28,20 @@ My work includes:
 DXJ Labs is currently developing **[VINSS](https://github.com/DXJLabs/vinss)**, a shielded Deal Room for two-party crypto-native transactions on Starknet. It brings encrypted conversation, structured offer negotiation, escrow, fulfillment, settlement, and verifiable evidence into a single deal lifecycle.
 
 VINSS is under development, with technical validation focused on STRK20 shielded execution and privacy-sensitive deal coordination.
+
+### [Growhaven](https://github.com/ntfound-dev/Growhaven)
+
+A 3D farming, ranching, business and life simulation on Gno.land, with four interconnected professions, on-chain economic state, productive NFTs, marketplaces, barter and indexed rankings.
+
+I built the game client, Gno contracts, backend integrations, release tooling, automated tests and technical documentation. The public application is configured for Onyx testnet; the unified contract remains a release candidate. Independent security review is pending. A separate Stellar/Soroban integration is planned, not deployed.
+
+**Stack:** Gno, JavaScript, Three.js, Node.js, Python, GitHub Actions, Vercel.
+
+[Application](https://growhaven-pi.vercel.app/) · [Technical documentation](https://github.com/ntfound-dev/Growhaven/tree/main/docs/technical/gno) · [API reference](https://github.com/ntfound-dev/Growhaven/tree/main/docs/technical/gno/api) · [Release status](https://github.com/ntfound-dev/Growhaven/blob/main/docs/technical/gno/current-status.md)
+
+## Open-source engineering
+
+Growhaven's original software and associated documentation are MIT-licensed; original artwork and branding have separate terms. The [documentation CI](https://github.com/ntfound-dev/Growhaven/actions/runs/49423554634) verified 580 documented nonlegacy, non-test exported source declarations and 1,151 local links. This is source documentation coverage, not a security audit or deployed ABI certification.
 
 ---
 
@@ -66,6 +80,7 @@ These are independent hackathon projects that I designed and built to explore di
 
 ### Frontend
 
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -84,6 +99,7 @@ These are independent hackathon projects that I designed and built to explore di
 
 ### Blockchain
 
+![Gno](https://img.shields.io/badge/Gno-Gno.land-344054?style=for-the-badge)
 ![Cairo](https://img.shields.io/badge/Cairo-Starknet-EC796B?style=for-the-badge)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Move](https://img.shields.io/badge/Move-Blockchain-2C2D72?style=for-the-badge)
